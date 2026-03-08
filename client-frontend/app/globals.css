@@ -1,0 +1,18 @@
+@import "tailwindcss";
+ 
+body {
+  @apply antialiased;
+  background-color: #0F1724;
+  color: #E6EEF3;
+}
+
+@keyframes skeleton-slide {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+.animate-skeleton {
+  background: linear-gradient(90deg, rgba(255,255,255,0.02) 0%, rgba(255,255,255,0.06) 50%, rgba(255,255,255,0.02) 100%);
+  background-size: 200% 100%;
+  animation: skeleton-slide 1.5s linear infinite;
+}
